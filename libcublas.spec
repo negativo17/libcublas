@@ -6,7 +6,7 @@
 
 Name:           libcublas
 Epoch:          1
-Version:        13.7.0.27
+Version:        13.10.0.20
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA Basic Linear Algebra Subroutines (cuBLAS) libraries
 License:        CUDA Toolkit
@@ -94,6 +94,9 @@ sed -i \
 %{_libdir}/libcublasLt_static.a
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.10.0.20-1
+- Update to 13.10.0.20.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.7.0.27-1
 - Update to 13.7.0.27.
 
